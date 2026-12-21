@@ -2,6 +2,18 @@
 
 AI-powered spare part identification system with price comparison and market analysis.
 
+## Results
+
+| Item | Result |
+|---|---|
+| Dataset | 8,232 images I collected across 49 car part categories |
+| Models compared | MobileNetV2 and ResNet50, trained with transfer learning in PyTorch |
+| Selected model | ResNet50, chosen for higher precision |
+| Test accuracy | 80.8% (target: 80%) |
+| Overfitting | Train-validation accuracy gap cut from 30% to under 5% with dropout, data augmentation and early stopping |
+
+Built as my final year project for the BSc (Hons) Computer Science at the University of Huddersfield (2026).
+
 ## Features
 - 🔍 Image-based spare part recognition (49 classes)
 - 💰 Real-time price comparison from multiple retailers
